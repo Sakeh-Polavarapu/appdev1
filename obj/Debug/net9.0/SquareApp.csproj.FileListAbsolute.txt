@@ -1,0 +1,14 @@
+/Users/saketh/SquareApp/bin/Debug/net9.0/SquareApp
+/Users/saketh/SquareApp/bin/Debug/net9.0/SquareApp.deps.json
+/Users/saketh/SquareApp/bin/Debug/net9.0/SquareApp.runtimeconfig.json
+/Users/saketh/SquareApp/bin/Debug/net9.0/SquareApp.dll
+/Users/saketh/SquareApp/bin/Debug/net9.0/SquareApp.pdb
+/Users/saketh/SquareApp/obj/Debug/net9.0/SquareApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/saketh/SquareApp/obj/Debug/net9.0/SquareApp.AssemblyInfoInputs.cache
+/Users/saketh/SquareApp/obj/Debug/net9.0/SquareApp.AssemblyInfo.cs
+/Users/saketh/SquareApp/obj/Debug/net9.0/SquareApp.csproj.CoreCompileInputs.cache
+/Users/saketh/SquareApp/obj/Debug/net9.0/SquareApp.dll
+/Users/saketh/SquareApp/obj/Debug/net9.0/refint/SquareApp.dll
+/Users/saketh/SquareApp/obj/Debug/net9.0/SquareApp.pdb
+/Users/saketh/SquareApp/obj/Debug/net9.0/SquareApp.genruntimeconfig.cache
+/Users/saketh/SquareApp/obj/Debug/net9.0/ref/SquareApp.dll
